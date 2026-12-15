@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234959-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4959)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Complete, machine-verified disproof in pure Lean 4 (`v4.36.0`, `Init`-only) of **Questions 1.3, 1.4, and 1.8** from:
@@ -19,7 +20,7 @@ We construct an explicit irreducible subset system ($R$-subset system) $`\mathrm
 2. **Question 1.4 is FALSE** (`SuperHSoberCounterexample.question_1_4_false`):
    For the 2-point discrete $`T_0`$ space $T = \{0, 1\}$, $X$ is super $`\mathrm{H}_{\mathrm{ce}}`$-sober, yet the function space $`\mathbf{Top}_0(T, X)`$ equipped with the topology of pointwise convergence (homeomorphic to $X \times X$) is **not** super $`\mathrm{H}_{\mathrm{ce}}`$-sober.
 3. **Question 1.8 is FALSE** (`SuperHSoberCounterexample.question_1_8_false`):
-   The $`T_0`$ space $X \times X$ has **no* super $`\mathrm{H}_{\mathrm{ce}}`$-sobrification; equivalently, the category $\mathbf{SH\text{-}Sob}$ is *not** reflective in $`\mathbf{Top}_0`$.
+   The $`T_0`$ space $X \times X$ has **no super $`\mathrm{H}_{\mathrm{ce}}`$-sobrification; equivalently, the category $\mathbf{SH\text{-}Sob}$ is not** reflective in $`\mathbf{Top}_0`$.
 
 ## Verification
 
